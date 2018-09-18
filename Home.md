@@ -19,12 +19,13 @@ USERS:
     departments:
     - R&D department
     title: Software engineer
+    location: Paris
     phone: "06123456789"
   tdupond:
     name: Thierry Dupont
     departments:
     - Human resources
     title: Human resources department
-    location: San Theodoros
+    location: Marseille
     phone: "06999999999"
 ```
