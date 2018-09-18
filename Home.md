@@ -14,20 +14,17 @@ None
 ### YAML file
 ```
 USERS:
-  athompson:
-    name: Allan Thompson
+  fcharles:
+    name: Franck CHARLES
     departments:
-    - Les Cigares du Pharaon
-    - Le Crabe aux pinces d'or
-    - Coke en stock
-    - Vol 714 pour Sydney
-    title: Marin, contrebandier
-    phone: "1234567890"
-  calvarez:
-    name: Colonel Alvarez
+    - R&D department
+    title: Software engineer
+    phone: "06123456789"
+  tdupond:
+    name: Thierry Dupont
     departments:
-    - Tintin et les Picaros
-    title: Colonel
+    - Human resources
+    title: Human resources department
     location: San Theodoros
-    phone: "1234567890"
+    phone: "06999999999"
 ```
