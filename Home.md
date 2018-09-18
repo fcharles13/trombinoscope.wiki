@@ -29,3 +29,13 @@ USERS:
     location: Marseille
     phone: "06999999999"
 ```
+### Convert YAML to JSON
+1. Use [YAML to JSON converter](http://convertjson.com/yaml-to-json.htm)
+1. Use Python:
+```
+import yaml
+import json
+
+employees_yaml = yaml.load(open('employees.yaml', 'rb').read())
+open('employees.json', 'wb').write(json.dumps(employees_yaml))
+```
